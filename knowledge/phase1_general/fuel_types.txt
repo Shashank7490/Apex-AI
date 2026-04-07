@@ -1,0 +1,177 @@
+TOPIC: Fuel Types
+PHASE: 1 - General Knowledge
+SUBTOPIC: Petrol, Diesel, Electric, Hydrogen, LPG, Biofuel
+
+---
+
+WHAT IS AUTOMOTIVE FUEL?
+Fuel is the energy source a vehicle uses to generate motion. The type of fuel determines the engine design, running costs, environmental impact, and refuelling infrastructure required.
+
+---
+
+PETROL (GASOLINE)
+The most widely used automotive fuel globally. A refined product of crude oil.
+
+How it is used:
+- Mixed with air inside engine cylinders
+- Ignited by a spark plug
+- Combustion pushes pistons to generate power
+
+Octane rating:
+- Measures the fuel's resistance to knocking (uncontrolled pre-ignition)
+- Higher octane = more compression before ignition = more suitable for high-performance engines
+- Regular unleaded: 91-92 RON
+- Premium unleaded: 95 RON
+- Super/Ultimate: 97-99 RON
+- High-performance engines require higher octane — using lower octane causes knocking and engine damage
+
+Advantages:
+- Widely available globally
+- Fast refuelling
+- Good power-to-weight ratio for engines
+- Lower cold-weather issues than diesel
+
+Disadvantages:
+- Non-renewable resource
+- Produces CO2, NOx, and particulate emissions
+- Price volatile with global oil markets
+
+---
+
+DIESEL
+A heavier petroleum-based fuel used in compression ignition engines.
+
+How it differs from petrol:
+- Ignites through compression heat, not a spark
+- Higher energy density than petrol — more energy per litre
+- Engines are more thermally efficient
+
+Cetane rating: Diesel equivalent of octane. Higher cetane = smoother, quicker ignition.
+
+Advantages:
+- Better fuel economy — typically 25-30% more miles per litre than petrol
+- More torque at low RPM — better for towing, hauling, long-distance
+- Suits commercial vehicles and long-distance travellers
+
+Disadvantages:
+- Higher NOx and particulate emissions — worse for air quality in cities
+- Diesel particulate filter (DPF) requires motorway driving to regenerate — problematic for city-only drivers
+- Diesel engines heavier and more expensive
+- Falling out of favour due to emissions regulations
+- Misfuelling (putting petrol in a diesel) causes serious engine damage
+
+AdBlue (DEF — Diesel Exhaust Fluid):
+- A urea solution injected into the exhaust of modern diesel engines
+- Reacts with NOx in the selective catalytic reducer (SCR) to convert it to harmless nitrogen and water
+- Required in most Euro 6 diesel vehicles. Must be topped up regularly.
+
+---
+
+ELECTRIC (BATTERY)
+Electric vehicles store energy in lithium-ion battery packs and use electric motors to drive the wheels.
+
+Charging types:
+- AC Slow charging (Level 1): Standard home socket. 2-3kW. Very slow — suitable for overnight charging only.
+- AC Fast charging (Level 2): Home wallbox or public charger. 7-22kW. Charges most EVs in 4-8 hours.
+- DC Rapid charging: Public fast chargers. 50-350kW. Can charge to 80% in 20-45 minutes depending on car and charger.
+
+Key terms:
+- State of Charge (SoC): Current battery level expressed as a percentage.
+- Range: Distance achievable on a full charge. Real-world range is typically 10-20% less than official figures.
+- Charging curve: How fast a battery accepts charge at different SoC levels. Most EVs charge fastest between 10-80%.
+- Battery degradation: Over time and charge cycles, maximum battery capacity reduces slightly.
+- One-pedal driving: EV feature where lifting off the accelerator applies strong regenerative braking, slowing the car significantly without touching the brake pedal.
+
+Notable EV ranges (approximate real-world):
+- Tesla Model 3 Long Range: ~500km
+- BMW iX: ~450km
+- Hyundai Ioniq 6: ~480km
+- Nissan Leaf: ~200-250km
+
+---
+
+HYBRID FUEL USE
+Hybrid vehicles use petrol or diesel in combination with electric power.
+
+- Full hybrids (HEV): Petrol only — battery charged internally. No external charging.
+- Plug-in hybrids (PHEV): Both petrol and electricity from an external source.
+- When running on petrol: Same fuel grades as a standard petrol car.
+- When running on electric: Same charging infrastructure as a full EV.
+
+---
+
+LPG (LIQUEFIED PETROLEUM GAS)
+Also called autogas. A byproduct of natural gas and petroleum refining.
+
+How it works:
+- Stored as liquid under pressure in a dedicated tank
+- Converted to gas before entering the engine
+- Used in modified petrol engines (bi-fuel systems)
+
+Advantages:
+- Cheaper per litre than petrol or diesel
+- Lower CO2 and NOx emissions than petrol
+- Petrol system retained as backup
+
+Disadvantages:
+- Limited refuelling infrastructure
+- Reduced boot space for LPG tank
+- Lower energy density — slightly more LPG needed per km vs petrol
+- Conversion cost for non-factory LPG vehicles
+
+Common in: Taxis, fleet vehicles, some markets in Eastern Europe and Asia
+
+---
+
+COMPRESSED NATURAL GAS (CNG)
+Natural gas compressed to high pressure and stored in reinforced tanks.
+
+Advantages:
+- Very low particulate emissions
+- Cheaper running costs in countries with abundant natural gas
+- Lower CO2 than petrol or diesel
+
+Disadvantages:
+- Very limited public refuelling infrastructure
+- Large, heavy tanks reduce practicality
+- Lower energy density than petrol
+
+Common in: Commercial vehicles, taxis, buses — particularly in Italy, India, and parts of Asia
+
+---
+
+HYDROGEN
+Used in two ways in vehicles:
+
+1. Hydrogen fuel cell (FCEV): Hydrogen reacts with oxygen to generate electricity. Zero tailpipe emissions — only water vapour produced.
+2. Hydrogen combustion: Hydrogen burned directly in a modified internal combustion engine. BMW tested this with the Hydrogen 7.
+
+Current production FCEVs: Toyota Mirai, Hyundai Nexo
+Challenges: Very limited hydrogen refuelling stations, high production and distribution cost, most hydrogen currently produced from natural gas (grey hydrogen)
+
+Green hydrogen: Produced using renewable electricity to split water — genuinely zero-emission fuel. The long-term goal.
+
+---
+
+BIOFUELS
+Fuels derived from organic matter rather than fossil fuels.
+
+Types:
+- Bioethanol: Made from fermented plant sugars (corn, sugarcane). Blended with petrol. E10 = 10% ethanol, E85 = 85% ethanol.
+- Biodiesel: Made from vegetable oils or animal fats. Blended with diesel. B7 = 7% biodiesel.
+- HVO (Hydrotreated Vegetable Oil): Drop-in replacement for diesel. Reduces lifecycle CO2 significantly. Used in some road and motorsport applications.
+
+E10 fuel:
+- Standard petrol in many countries now contains 10% bioethanol
+- Most cars built after 2000 are compatible
+- Older vehicles and some classic cars may have rubber components incompatible with E10
+- Slightly lower energy density — marginal reduction in MPG compared to E5
+
+---
+
+FUEL ECONOMY TERMS
+- MPG (Miles per Gallon): Imperial measure of fuel efficiency. Higher = more efficient.
+- L/100km: Metric measure. Litres consumed per 100 kilometres. Lower = more efficient.
+- WLTP (Worldwide Harmonised Light Vehicle Test Procedure): Current official fuel economy and emissions test standard. More realistic than old NEDC figures.
+- Real-world vs official figures: Official figures achieved under test conditions. Real-world consumption is typically 10-20% higher.
+- Fuel range: Distance a car can travel on a full tank. Calculated as tank size divided by consumption rate.

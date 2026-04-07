@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>APEX</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <span class="logo-text">APEX</span>
+      <span class="logo-tag">AI — Car Intelligence</span>
+    </div>
+    <div class="status-indicator">
+      <span class="status-dot" id="statusDot"></span>
+      <span class="status-label" id="statusLabel">Connecting...</span>
+    </div>
+  </header>
+
+  <div class="tach-strip"></div>
+
+  <main class="chat-wrapper">
+    <div id="messages">
+
+      <!-- Welcome message -->
+      <div class="message ai">
+        <div class="message-bubble">
+          <p>Welcome to <strong>APEX</strong> — your dedicated car knowledge AI.</p>
+          <p>Ask me anything about cars — from how an engine works to the difference between AWD and 4WD. Let's talk cars.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="input-area">
+    <div class="input-row">
+      <textarea
+        id="userInput"
+        placeholder="Ask anything about cars..."
+        rows="1"
+        autofocus
+      ></textarea>
+      <button id="sendBtn" onclick="sendMessage()">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+    <p class="input-hint">Press <kbd>Enter</kbd> to send · <kbd>Shift+Enter</kbd> for new line</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

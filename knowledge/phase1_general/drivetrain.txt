@@ -1,0 +1,136 @@
+TOPIC: Drivetrain and Drive Configurations
+PHASE: 1 - General Knowledge
+SUBTOPIC: FWD, RWD, AWD, 4WD, 4x4
+
+---
+
+WHAT IS A DRIVETRAIN?
+The drivetrain is the collection of components that transfer power from the engine to the wheels. It includes the transmission, driveshafts, differentials, and axles.
+
+---
+
+FRONT-WHEEL DRIVE (FWD)
+In a front-wheel drive car, the engine sends power only to the front wheels. The front wheels handle both steering and propulsion.
+
+How it works:
+- Engine and transmission are mounted transversely (sideways) at the front
+- Power goes through a differential to both front wheels via CV axles
+- The rear wheels simply roll freely
+
+Advantages:
+- More interior space — no driveshaft tunnel running through the cabin
+- Better traction in wet and light snow — weight of engine sits over driven wheels
+- Cheaper to manufacture and maintain
+- Better fuel efficiency due to lighter weight
+
+Disadvantages:
+- Understeer tendency — car wants to go straight when pushed hard in corners
+- Torque steer — steering wheel can pull to one side under hard acceleration
+- Limited performance ceiling — not ideal for high-power applications
+- Front tyres do all the work — steering, braking, and driving
+
+Common in: most everyday hatchbacks, sedans, and small SUVs (Honda Civic, Toyota Corolla, VW Golf)
+
+---
+
+REAR-WHEEL DRIVE (RWD)
+In a rear-wheel drive car, the engine sends power only to the rear wheels. The front wheels handle only steering.
+
+How it works:
+- Engine (usually mounted at the front) sends power through a transmission
+- A driveshaft runs through the centre of the car to a rear differential
+- The differential splits power between the two rear wheels
+- Front wheels steer independently
+
+Advantages:
+- Better weight distribution — 50/50 front/rear is ideal for handling
+- Oversteer capability — rear can step out for dynamic cornering
+- Front wheels dedicated to steering only — better steering feel
+- Better for high-power cars — rear wheels can handle more torque
+- Preferred by driving enthusiasts and performance car makers
+
+Disadvantages:
+- Less interior space due to driveshaft tunnel
+- Worse traction in rain and snow
+- More expensive to manufacture
+- Oversteer can be dangerous for inexperienced drivers
+
+Common in: sports cars, muscle cars, luxury sedans, trucks (BMW 3 Series, Ford Mustang, Mercedes C-Class, Mazda MX-5)
+
+---
+
+ALL-WHEEL DRIVE (AWD)
+AWD sends power to all four wheels automatically, with the system managing power distribution without driver input.
+
+How it works:
+- A centre differential or multi-plate clutch distributes power between front and rear axles
+- The system continuously monitors wheel slip and adjusts torque distribution
+- Most AWD systems are full-time (always active) or automatic (engages when slip is detected)
+
+Types of AWD:
+- Symmetrical AWD: Equal power split front and rear (Subaru's trademark system)
+- Torque vectoring AWD: Actively sends more power to individual wheels for better handling (found in performance cars)
+- On-demand AWD: Primarily FWD, switches to AWD when slip is detected (common in crossovers)
+
+Advantages:
+- Excellent traction in all conditions — rain, snow, loose surfaces
+- Better acceleration on slippery surfaces
+- More confidence-inspiring for everyday drivers
+
+Disadvantages:
+- Heavier than FWD or RWD — impacts fuel efficiency
+- More complex and expensive to maintain
+- Does not improve braking or cornering — only traction
+
+Common in: SUVs, crossovers, performance saloons, rally-derived cars (Subaru Outback, Audi Quattro, Tesla Model 3 AWD)
+
+---
+
+FOUR-WHEEL DRIVE (4WD / 4x4)
+4WD is a more robust, driver-controlled system designed primarily for off-road use. Unlike AWD, it locks the front and rear axles together for maximum traction.
+
+How it works:
+- A transfer case splits power between front and rear axles
+- Driver selects 2H (two-wheel high), 4H (four-wheel high), or 4L (four-wheel low)
+- 4L provides maximum torque multiplication for severe off-road situations
+- Locking differentials can force equal power to all wheels regardless of grip
+
+2H: Normal road driving — rear wheels only
+4H: Slippery roads, light off-road — all four wheels driven
+4L: Severe off-road, rock crawling, deep mud — maximum torque, very low speed
+
+Advantages:
+- Outstanding off-road capability
+- Maximum traction in extreme conditions
+- Low range gearing for crawling over obstacles
+
+Disadvantages:
+- Cannot be used on dry tarmac in 4WD mode — drivetrain binding
+- Heavy and fuel-inefficient
+- Not designed for performance driving
+
+Common in: pickup trucks, serious off-roaders (Toyota Land Cruiser, Ford Ranger, Jeep Wrangler, Land Rover Defender)
+
+---
+
+AWD vs 4WD — KEY DIFFERENCE
+AWD is automatic, always-on, and optimised for road use including light off-road.
+4WD is manual, driver-selected, and built for serious off-road conditions.
+AWD cannot be turned off. 4WD should only be engaged when needed.
+
+---
+
+DIFFERENTIAL
+A differential is a gear system that allows wheels on the same axle to rotate at different speeds — essential when cornering because the outer wheel travels further than the inner wheel.
+
+Types:
+- Open differential: Standard unit, sends power to the wheel with least resistance. Can lose traction if one wheel spins freely.
+- Limited Slip Differential (LSD): Limits the speed difference between wheels, keeping both wheels driving even if one loses grip.
+- Locking differential: Forces both wheels to spin at the same speed regardless of traction. Used in off-roading.
+- Torque vectoring differential: Actively distributes power between wheels for performance handling.
+
+---
+
+DRIVESHAFT AND CV JOINTS
+- Driveshaft: A rotating shaft that transmits torque from the transmission to the differential
+- CV joint (Constant Velocity joint): A flexible coupling that allows the driveshaft to transmit power at varying angles — essential for steering and suspension movement

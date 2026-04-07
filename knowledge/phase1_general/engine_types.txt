@@ -1,0 +1,124 @@
+TOPIC: Engine Types
+PHASE: 1 - General Knowledge
+SUBTOPIC: Internal Combustion, Electric, Hybrid
+
+---
+
+WHAT IS A CAR ENGINE?
+A car engine is a machine that converts energy into mechanical motion to move the vehicle. The type of engine determines how that energy is sourced and converted.
+
+---
+
+INTERNAL COMBUSTION ENGINE (ICE)
+An internal combustion engine burns fuel inside cylinders to generate power. This is the most common engine type found in cars worldwide.
+
+How it works:
+- Fuel (petrol or diesel) is mixed with air inside a cylinder
+- A spark plug ignites the mixture (petrol engines) or compression ignites it (diesel engines)
+- The explosion pushes a piston down
+- The piston's movement rotates the crankshaft
+- The crankshaft transfers rotation to the wheels via the drivetrain
+
+Key components: pistons, cylinders, crankshaft, camshaft, valves, spark plugs, fuel injectors
+
+Engine configurations:
+- Inline-4 (I4): Four cylinders in a straight line. Most common in everyday cars. Fuel efficient and compact.
+- Inline-6 (I6): Six cylinders in a line. Smoother than I4, better power. Found in BMWs and older performance cars.
+- V6: Six cylinders arranged in a V shape. Compact and powerful. Common in mid-size cars and SUVs.
+- V8: Eight cylinders in a V. High power output. Found in muscle cars, trucks, and performance vehicles.
+- V10: Ten cylinders. Rare, found in supercars like the Lamborghini Huracán and the Dodge Viper.
+- V12: Twelve cylinders. Extreme smoothness and power. Found in ultra-luxury cars like Ferrari, Lamborghini, and Rolls-Royce flagships.
+- Flat/Boxer: Cylinders laid horizontally opposing each other. Lower centre of gravity. Used by Porsche and Subaru.
+- Rotary (Wankel): Uses rotating triangular rotors instead of pistons. Compact and high-revving. Used by Mazda in the RX-7 and RX-8.
+
+Displacement:
+Engine displacement is the total volume swept by all pistons in one cycle, measured in litres or cubic centimetres (cc). A larger displacement generally means more power. Example: a 2.0L engine has 2000cc of displacement.
+
+Naturally Aspirated vs Forced Induction:
+- Naturally aspirated: Air enters the engine using only atmospheric pressure. Reliable and linear power delivery.
+- Turbocharged: A turbine driven by exhaust gases forces more air into the engine, increasing power without increasing displacement.
+- Supercharged: A compressor driven directly by the engine forces more air in. Instant power delivery with no turbo lag.
+- Twin-turbo: Two turbochargers working together for greater power.
+
+---
+
+DIESEL ENGINE
+Diesel engines are a type of internal combustion engine that use compression ignition instead of spark ignition.
+
+How it differs from petrol:
+- No spark plugs — air is compressed until it gets hot enough to ignite diesel fuel spontaneously
+- Higher compression ratios than petrol engines
+- More torque at lower RPM, making them ideal for towing and long-distance driving
+- More fuel efficient than petrol engines
+- Heavier and more expensive to build
+
+Common uses: trucks, SUVs, commercial vehicles, long-distance touring cars
+
+---
+
+ELECTRIC MOTOR (EV)
+Electric vehicles use one or more electric motors powered by a battery pack instead of burning fuel.
+
+How it works:
+- A large lithium-ion battery pack stores electrical energy
+- The battery powers electric motors
+- Electric motors convert electrical energy directly into rotational motion
+- No combustion, no exhaust, no gearbox needed in most cases
+
+Key advantages:
+- Instant torque from 0 RPM — EVs accelerate very quickly
+- No tailpipe emissions
+- Lower running costs — electricity is cheaper than fuel
+- Fewer moving parts — less maintenance required
+- Regenerative braking recovers energy when slowing down
+
+Key disadvantages:
+- Range anxiety — limited range compared to petrol cars on a single charge
+- Long charging times compared to refuelling
+- Battery degradation over time
+- High upfront cost
+- Charging infrastructure still developing in many regions
+
+Key terms:
+- kWh (kilowatt-hour): Unit of battery capacity. More kWh = longer range.
+- Range: Distance an EV can travel on a full charge, measured in kilometres or miles.
+- Charging levels: Level 1 (slow, home socket), Level 2 (faster, home/public charger), DC Fast Charging (rapid, motorway chargers)
+
+---
+
+HYBRID ENGINE
+A hybrid vehicle combines an internal combustion engine with one or more electric motors and a battery.
+
+Types of hybrids:
+
+Mild Hybrid (MHEV):
+- A small electric motor assists the combustion engine but cannot power the car alone
+- Improves fuel efficiency slightly
+- Cannot be plugged in to charge
+- Example: Many modern Ford and Mercedes models
+
+Full Hybrid (HEV):
+- Can run on the electric motor alone at low speeds
+- The battery is charged by the engine and regenerative braking
+- Cannot be plugged in
+- Example: Toyota Prius, Toyota Camry Hybrid
+
+Plug-in Hybrid (PHEV):
+- Larger battery that can be charged from an external power source
+- Can drive meaningful distances on electric power alone (typically 30-80km)
+- Falls back to combustion engine when battery is depleted
+- Example: Mitsubishi Outlander PHEV, BMW 330e, Volvo XC60 T8
+
+---
+
+HYDROGEN FUEL CELL
+A hydrogen fuel cell vehicle (FCEV) generates electricity from hydrogen gas to power electric motors.
+
+How it works:
+- Hydrogen stored in a tank reacts with oxygen in a fuel cell
+- This reaction generates electricity and produces only water vapour as a byproduct
+- The electricity powers electric motors
+
+Current production FCEVs: Toyota Mirai, Hyundai Nexo
+
+Challenges: hydrogen fuelling infrastructure is very limited, high production cost

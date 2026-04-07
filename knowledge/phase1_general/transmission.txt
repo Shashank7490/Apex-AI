@@ -1,0 +1,133 @@
+TOPIC: Transmission and Gearboxes
+PHASE: 1 - General Knowledge
+SUBTOPIC: Manual, Automatic, CVT, DCT, AMT
+
+---
+
+WHAT IS A TRANSMISSION?
+A transmission (also called a gearbox) is a mechanical system that transfers power from the engine to the wheels. It allows the engine to operate efficiently across a range of speeds by changing gear ratios.
+
+Why gears are needed:
+- Engines produce maximum power only within a specific RPM range
+- Gears allow the engine to stay in that efficient range while the car accelerates or decelerates
+- Low gears provide more torque for acceleration and climbing
+- High gears allow efficient cruising at speed with the engine spinning slowly
+
+---
+
+MANUAL TRANSMISSION (MT)
+Also called a stick shift or standard transmission.
+
+How it works:
+- The driver presses the clutch pedal to disengage the engine from the gearbox
+- The driver moves the gear lever to select the desired gear
+- Releasing the clutch re-engages the engine to the new gear
+- The driver must match engine speed (RPM) to road speed when changing gears
+
+Components:
+- Clutch: A friction disc that connects and disconnects the engine from the gearbox
+- Gear lever (stick): Used to select gears
+- Synchromesh: Mechanism that matches gear speeds for smooth changes
+
+Common configurations: 5-speed, 6-speed, 7-speed
+
+Advantages:
+- Greater driver control and engagement
+- Generally better fuel efficiency in skilled hands
+- Lower purchase and maintenance cost
+- Preferred by driving enthusiasts
+
+Disadvantages:
+- Learning curve for new drivers
+- Tiring in heavy stop-and-go traffic
+- Risk of stalling the engine
+
+---
+
+AUTOMATIC TRANSMISSION (AT)
+An automatic gearbox changes gears without driver input using a torque converter and hydraulic system.
+
+How it works:
+- A torque converter replaces the clutch, using fluid coupling to transfer power
+- The transmission control unit (TCU) monitors speed, throttle, and load
+- The system selects and changes gears automatically
+- Driver selects modes: P (Park), R (Reverse), N (Neutral), D (Drive)
+
+Common configurations: 6-speed, 8-speed, 9-speed, 10-speed automatics
+
+Advantages:
+- Easy to drive — no clutch pedal
+- Smooth gear changes
+- Ideal for city driving and traffic
+
+Disadvantages:
+- Traditionally less fuel efficient than manual (gap is closing in modern units)
+- Less driver involvement
+- More expensive to repair
+
+---
+
+CONTINUOUSLY VARIABLE TRANSMISSION (CVT)
+A CVT has no fixed gears. Instead it uses a belt and two pulleys that change diameter to provide an infinite range of gear ratios.
+
+How it works:
+- Two cone-shaped pulleys connected by a steel belt or chain
+- The pulleys change width to vary the effective gear ratio continuously
+- The engine always stays at its most efficient RPM
+
+Advantages:
+- Very smooth acceleration with no gear shift interruptions
+- Excellent fuel efficiency
+- Simple and reliable
+
+Disadvantages:
+- Feels disconnected — no sense of gear changes
+- Rubber-band feeling during hard acceleration
+- Not suited to high-performance applications
+- Unusual sound characteristics
+
+Common in: Japanese economy cars (Honda, Toyota, Nissan), many hybrid vehicles
+
+---
+
+DUAL CLUTCH TRANSMISSION (DCT)
+A DCT uses two separate clutches — one for odd gears and one for even gears — allowing near-instantaneous gear changes.
+
+How it works:
+- While in 3rd gear, the transmission pre-selects 2nd or 4th
+- When a shift is needed, one clutch disengages and the other engages simultaneously
+- Result: gear changes in milliseconds with no power interruption
+
+Advantages:
+- Very fast gear changes — faster than any manual driver
+- Fuel efficient — combines advantages of manual and automatic
+- Available in fully automatic or paddle-shift manual modes
+
+Disadvantages:
+- Can be jerky at low speeds / in traffic (wet clutch DCTs are better here)
+- More complex and expensive than a traditional automatic
+- Can be less smooth than a traditional torque-converter automatic
+
+Common in: Volkswagen Group (DSG), Porsche (PDK), Ford (PowerShift), many performance cars
+
+---
+
+AUTOMATED MANUAL TRANSMISSION (AMT)
+An AMT is a manual gearbox with an automated actuator controlling the clutch and gear changes. It thinks like a manual but operates like an automatic.
+
+Common in: Budget cars in India (Maruti Suzuki, Tata, Renault), entry-level European cars
+
+Advantages: low cost, better fuel economy than traditional automatic
+
+Disadvantages: jerky at low speeds, slower shifts than DCT or proper automatic
+
+---
+
+TORQUE CONVERTER vs CLUTCH
+- Torque converter: Used in traditional automatics. Uses fluid coupling — smoother but with some power loss.
+- Clutch (friction disc): Used in manuals and DCTs. Direct mechanical connection — more efficient but requires precise operation.
+
+---
+
+PADDLE SHIFTERS
+Paddle shifters are controls mounted on the steering wheel that allow the driver to manually change gears in an automatic or DCT without a gear lever. The right paddle upshifts (+) and the left paddle downshifts (-).

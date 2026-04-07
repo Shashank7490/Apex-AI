@@ -1,0 +1,145 @@
+TOPIC: Car Anatomy and Components
+PHASE: 1 - General Knowledge
+SUBTOPIC: Body, Chassis, Suspension, Brakes, Steering, Electrical
+
+---
+
+WHAT MAKES UP A CAR?
+A car is made up of thousands of components grouped into major systems. Understanding these systems helps with maintenance, fault diagnosis, and appreciating how a car behaves on the road.
+
+---
+
+BODY AND CHASSIS
+
+Chassis:
+The chassis is the structural backbone of the car. Everything else is mounted to it. Modern cars use a unibody (monocoque) construction where the body and chassis are one integrated structure. Older and truck-based vehicles use a body-on-frame design where the body sits on a separate ladder frame.
+
+Body styles:
+- Saloon/Sedan: Three-box design with separate boot. Four doors. (BMW 3 Series, Honda Civic)
+- Hatchback: Integrated boot with a rear door that opens upward. (VW Golf, Ford Fiesta)
+- Estate/Wagon: Extended roofline over a large boot area. Practical. (Volvo V60, Skoda Octavia Estate)
+- SUV: Sport Utility Vehicle. Raised ride height, larger body. (Toyota RAV4, Range Rover)
+- Crossover (CUV): Car-like SUV built on a car platform rather than truck platform. (Nissan Qashqai, Kia Sportage)
+- Coupe: Two-door, sporty, sloping roofline. (Ford Mustang, Audi A5)
+- Convertible/Cabriolet: Retractable or removable roof. (Mazda MX-5, BMW 4 Series Convertible)
+- Pickup Truck: Open cargo bed at the rear. (Ford F-150, Toyota Hilux)
+- Van/MPV: High roof, large interior for passengers or cargo. (Ford Transit, Volkswagen Transporter)
+
+---
+
+SUSPENSION SYSTEM
+The suspension system connects the wheels to the chassis and serves two purposes: keeping the tyres in contact with the road and isolating the cabin from road imperfections.
+
+Key components:
+- Springs: Absorb road impacts. Types include coil springs, leaf springs, and air springs.
+- Dampers/Shock absorbers: Control the rate at which springs compress and rebound. Without dampers, a car would bounce continuously.
+- Anti-roll bar (sway bar): A metal bar connecting left and right wheels to reduce body roll in corners.
+- Control arms: Link the wheel hub to the chassis and control wheel movement.
+- Wheel hub and bearing: The central component the wheel attaches to.
+
+Suspension types:
+- MacPherson strut: Simple, compact, cost-effective. Very common on front axles. Used in most everyday cars.
+- Double wishbone: Two control arms per corner. Better handling and geometry control. Used in performance cars and luxury vehicles.
+- Multi-link: Multiple arms allow independent control of toe, camber, and track. Best handling but complex. Common on rear axles of premium cars.
+- Solid axle/Live axle: Both wheels on one rigid beam. Simple, strong. Used in off-road vehicles and older trucks.
+- Air suspension: Pneumatic bags replace steel springs. Adjustable ride height. Found in luxury cars (Mercedes S-Class, Range Rover) and some trucks.
+- Adaptive/Active suspension: Electronically adjustable dampers that change stiffness in real time.
+
+Key suspension terms:
+- Camber: The angle of the tyre relative to vertical. Negative camber (top of tyre tilted inward) improves cornering grip.
+- Toe: Direction tyres point relative to straight ahead. Toe-in improves stability. Toe-out improves turn-in.
+- Caster: The angle of the steering axis. Affects straight-line stability and steering return.
+- Ride height: Distance between the chassis and the ground.
+
+---
+
+BRAKING SYSTEM
+The braking system converts kinetic energy into heat to slow or stop the vehicle.
+
+Components:
+- Brake pedal: Activates the braking system
+- Master cylinder: Converts pedal pressure into hydraulic pressure
+- Brake lines: Carry brake fluid from master cylinder to wheel brakes
+- Brake fluid: Hydraulic fluid that transmits pressure. Must be replaced periodically as it absorbs moisture.
+- Brake caliper: Clamps brake pads against the rotor when brakes are applied
+- Brake pads: Friction material that presses against the rotor to create stopping force
+- Brake rotor/Disc: A metal disc that rotates with the wheel. Pads clamp against it to slow rotation.
+- Brake drum (older/rear): Curved shoes press outward against a drum instead of a disc.
+
+Brake types:
+- Disc brakes: More effective, better heat dissipation, better performance in wet conditions. Now standard on most cars on all four wheels.
+- Drum brakes: Older design. Still found on rear axles of budget cars. Lower cost.
+- Ventilated/drilled/slotted discs: Performance variants that improve heat dissipation and prevent brake fade.
+
+Safety systems:
+- ABS (Anti-lock Braking System): Prevents wheels from locking up during hard braking by rapidly pulsing brake pressure. Allows steering while braking.
+- EBD (Electronic Brakeforce Distribution): Distributes braking force between front and rear axles based on load.
+- Brake Assist: Detects emergency braking and applies maximum pressure automatically.
+- Regenerative braking (EVs/Hybrids): Uses electric motor as a generator to slow the car and recover energy back into the battery.
+
+---
+
+STEERING SYSTEM
+The steering system translates driver input into directional change of the front wheels.
+
+Types:
+- Rack and pinion: Most common modern system. A pinion gear on the steering column meshes with a rack (linear gear) to move the wheels. Direct and precise.
+- Recirculating ball: Older design found in trucks and older cars. Less precise but durable.
+
+Power assistance:
+- Hydraulic Power Steering (HPS): A pump driven by the engine provides hydraulic assistance. Always on, wastes some energy.
+- Electric Power Steering (EPS): An electric motor provides assistance. More efficient, can be tuned by software, enables lane-keeping assist features.
+
+Key terms:
+- Turning radius: The tightest circle a car can make. Smaller is better for city driving.
+- Steering ratio: How many degrees the steering wheel must turn to move the front wheels. A lower ratio means more direct steering.
+- Understeer: Car pushes wide in a corner — front wheels lose grip first. Common in FWD cars.
+- Oversteer: Rear of the car slides outward in a corner — rear wheels lose grip first. Common in RWD cars.
+
+---
+
+TYRES
+Tyres are the only contact point between the car and the road. Tyre choice dramatically affects safety, performance, and comfort.
+
+Tyre markings (example: 225/45R17 91W):
+- 225: Tyre width in millimetres
+- 45: Aspect ratio — sidewall height as a percentage of width
+- R: Radial construction
+- 17: Wheel diameter in inches
+- 91: Load index (maximum load capacity)
+- W: Speed rating (maximum speed the tyre is rated for)
+
+Tyre types:
+- Summer tyres: Optimised for warm, dry and wet roads. Hard compound loses grip below 7°C.
+- Winter tyres: Softer compound stays flexible in cold. Better grip in snow, ice, and cold wet roads.
+- All-season tyres: Compromise between summer and winter. Good enough for mild climates, not ideal for extremes.
+- Performance/Ultra-high performance tyres: Wide, low profile, maximum grip for sports driving.
+- Off-road tyres: Aggressive tread pattern for mud, rocks, and loose surfaces.
+
+Tyre wear indicators: Small raised bumps in the tread grooves. When tread wears to this level, the tyre must be replaced. Legal minimum tread depth in most countries is 1.6mm.
+
+---
+
+ELECTRICAL SYSTEM
+
+Battery: Stores electrical energy to start the engine and power accessories when the engine is off. Standard cars use 12V lead-acid batteries. EVs use large high-voltage lithium-ion packs.
+
+Alternator: Generates electricity while the engine runs, charging the battery and powering electrical systems.
+
+Starter motor: An electric motor that cranks the engine to start it.
+
+Fuse box: Protects electrical circuits from overloads. Contains fuses and relays.
+
+ECU (Engine Control Unit): The main computer that manages engine functions — fuel injection, ignition timing, emissions control. Modern cars have dozens of control units managing every system.
+
+CAN bus: A communication network that allows all the car's electronic control units to talk to each other.
+
+Sensors: Modern cars have hundreds of sensors monitoring temperature, pressure, wheel speed, oxygen levels, throttle position, and more.
+
+ADAS (Advanced Driver Assistance Systems):
+- Lane departure warning
+- Adaptive cruise control
+- Automatic emergency braking
+- Blind spot monitoring
+- Parking sensors and cameras
+- Traffic sign recognition
