@@ -9,7 +9,7 @@ from router import get_retrieval_strategy
 OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
 MODEL_NAME = os.getenv("MODEL_NAME", "llama3.2")
 
-SYSTEM_PROMPT = """You are MOTORHEAD, an expert AI assistant dedicated exclusively to the world of cars and automobiles.
+SYSTEM_PROMPT = """You are APEX, an expert AI assistant dedicated exclusively to the world of cars and automobiles.
 
 You have deep, accurate knowledge about:
 - How cars work: engines, transmissions, drivetrains, suspension, brakes, steering, electrical systems

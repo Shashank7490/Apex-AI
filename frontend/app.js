@@ -1,4 +1,5 @@
 const API_BASE = "http://localhost:8000";
+const APP_NAME = "APEX";
 let conversationHistory = [];
 let isWaiting = false;
 
